@@ -20,8 +20,8 @@ const NavBar = () => {
             <a href="#hero">Home</a>
             <a href="#about-me">About</a>
             <a href="#projects">Projects</a>
-            {/* <a href="#experience">Experience</a>
-            <a href="#contact">Contact</a> */}
+            <a href="#experience">Experience</a>
+            {/* <a href="#contact">Contact</a> */}
 
           </ul>
 
@@ -38,8 +38,8 @@ const NavBar = () => {
 
               <a href="#about-me" onClick={closeMenu}>About</a>
               <a href="#projects" onClick={closeMenu}>Projects</a>
-              {/* <a href="#experience" onClick={closeMenu}>Experience</a>
-              <a href="#contact" onClick={closeMenu}>Contact</a> */}
+              <a href="#experience" onClick={closeMenu}>Experience</a>
+              {/*<a href="#contact" onClick={closeMenu}>Contact</a> */}
               
               <li>
                 <a href="/Parminder_Randhawa_Resume.pdf" onClick={closeMenu}>

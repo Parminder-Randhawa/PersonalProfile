@@ -5,6 +5,7 @@ import Showcase from './components/Showcase'
 import gsap from 'gsap';
 import { ScrollTrigger } from "gsap/all";
 import Projects from './components/Projects';
+import Experience from './components/Experience';
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -16,6 +17,7 @@ const App = () => {
       <AboutMe/>
       <Showcase/>
       <Projects/>
+      <Experience/>
     </main>
   )
 }

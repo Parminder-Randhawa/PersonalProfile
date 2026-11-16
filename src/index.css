@@ -280,6 +280,18 @@ body {
     }
   }
 
+  #experience {
+    @apply relative w-full min-h-screen py-24 overflow-hidden;
+
+    .education-section {
+      @apply w-full px-6 mb-32;
+    }
+
+    .work-section {
+      @apply w-full px-6;
+    }
+  }
+
   /* #features {
     @apply pt-40 relative;
 
